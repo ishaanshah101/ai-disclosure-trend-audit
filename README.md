@@ -46,6 +46,15 @@ blinded sample of 300 sentences and a scoring script are published for that.
 
 ![Mean AI sentences per filing by class and era](figures/fig7_counts.png)
 
+## Related study
+
+This is the follow-up to
+[ai-claims-audit](https://github.com/ishaanshah101/ai-claims-audit), a pilot that rated
+the AI sentences in a sample of 60 calendar-2025 10-K filings and found that only one
+capability claim out of 75 was specific enough for an outside reader to verify. This study
+keeps that pilot's rubric, splitter and extraction rules, extends the sample to 2015
+through 2026, and asks how the composition of AI language has changed over the decade.
+
 ## Revision history
 
 - **18 October 2026:** first version, preregistered, six dated amendments.
